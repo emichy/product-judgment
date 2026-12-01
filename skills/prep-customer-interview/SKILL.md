@@ -51,13 +51,12 @@ Same arc, different anchor. Default to customer if unclear.
 
 | Who | Anchor on | Gold question | Trap |
 |-----|-----------|---------------|------|
-| **Customer** | Cost inside our product | "Walk me through last Monday." | One power user as the pattern |
+| **Customer** | Cost inside our product | "Walk me through the last time." | One power user as the pattern |
 | **Prospect** | Their current tool, and why now | "What happened that made you look this quarter?" | Evaluation wishlists. The asker often isn't the user |
 | **Churned** | The last straw | "What replaced us? What do you miss?" | The polite exit reason |
-| **Lost deal** | What actually won | "If we'd had X, would it have changed?" | Feature as cover for price or a champion leaving |
+| **Lost deal** | What actually won | "Walk me through the day you decided. What tipped it?" | Feature as cover for price or a champion leaving |
 | **Stalled trial** | The moment they stopped | "What were you about to do when you left?" | Asking what they'd want |
 
-Prospect's workaround is the incumbent or the spreadsheet — that's the spec.
 "Nothing" from a churned customer is an honest answer.
 
 ## The questions
