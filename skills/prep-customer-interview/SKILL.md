@@ -32,7 +32,7 @@ Answer first, in one sentence. Then only the evidence that carries it. Evidence 
 
 | When | Deliver |
 |------|---------|
-| **Always** | The anchor, one sentence. Never open with what you need from them, and never as a form or a menu. |
+| **Always** | The anchor, one sentence — shaped by who you're talking to. Never open with what you need from them, and never as a form or a menu. |
 | **Call is named** | 4–5 questions on the anchor **and** 1–2 that zoom out — both required. Then `Listen for`. Skip Who'll react unless they ask who else. |
 | **Nobody named** | Who'll react table and the drafted ask. Skip the script unless they asked for questions too — asked for both, get both. |
 | **Unclear which** | Take the named-call path with a placeholder in the blank. Never ask which they wanted. |
@@ -44,6 +44,20 @@ One sentence — the thing that, if wrong, changes what you'd build. Not a list 
 No bet yet is still a call. The anchor becomes what you don't understand about how they work. Don't manufacture a bet to justify the conversation.
 
 This call is not to count how many people have the problem. Tickets do that. This call is what it costs them, and whether they'd change.
+
+## Who you're talking to
+
+Same arc, different anchor. Default to customer if unclear.
+
+| Who | Anchor on | Gold question | Trap |
+|-----|-----------|---------------|------|
+| **Customer** | Cost inside our product | "Walk me through the last time." | One power user as the pattern |
+| **Prospect** | Their current tool, and why now | "What happened that made you look this quarter?" | Evaluation wishlists. The asker often isn't the user |
+| **Churned** | The last straw | "What replaced us? What do you miss?" | The polite exit reason |
+| **Lost deal** | What actually won | "Walk me through the day you decided. What tipped it?" | Feature as cover for price or a champion leaving |
+| **Stalled trial** | The moment they stopped | "What were you about to do when you left?" | Asking what they'd want |
+
+"Nothing" from a churned customer is an honest answer.
 
 ## The questions
 

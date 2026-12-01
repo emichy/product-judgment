@@ -73,7 +73,7 @@ Two or more transcripts → same contract, counted.
 
 **Corroborated** — search found the same workaround or language
 **Contradicted** — data or tickets say otherwise
-**Thin** — one quote, nothing in tickets. Valid verdict — say it. "We'd pay" with no number they already spend is Thin. "A lot" with no count is Thin.
+**Thin** — one quote, nothing in tickets. Valid verdict — say it. "We'd pay" with no number they already spend is Thin. "A lot" with no count is Thin. A prospect's feature ask with no behavior in their current tool is Thin. So is a lost-deal reason nobody else repeats.
 **Across calls** — same workaround, same shrug, same question nobody asked. Two polite yeses is not a pattern; it's the same call twice.
 If you cite a ticket: one line on open / shipped / canceled. Don't collapse versions or treat a title as what shipped.
 
