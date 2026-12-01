@@ -7,7 +7,8 @@ description: >-
   signal is a pattern, or what ticket to file. "Extract some insights." /
   "What did we learn?" / "What does this mean?" / "What do we do with this
   call?" / "What do these calls have in common?" Do not use for coaching how
-  they interviewed (review-interview).
+  they interviewed (review-interview) or for a support ticket to answer
+  (mine-the-ticket).
 ---
 
 # Extract customer insights
