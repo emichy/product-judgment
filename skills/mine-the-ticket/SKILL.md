@@ -28,7 +28,7 @@ Answer first, in one sentence. Then only the evidence that carries it. Evidence 
 
 | Step | Deliver |
 |------|---------|
-| **1** | Reply draft. Fix or explanation first — what happened, what we did, what they do now. Then 1–2 questions. Never auto-send. |
+| **1** | Reply draft. Fix or explanation first — what happened, what we did, what they do now. Then 0–2 questions. Never auto-send. |
 | **2** | Internal note, one line: **No gold.** or **Gold:** the problem underneath · touches [bet] or "nothing current." |
 
 ## The questions
