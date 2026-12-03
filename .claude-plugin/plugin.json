@@ -1,7 +1,7 @@
 {
   "name": "product-judgment",
-  "description": "Product judgment for product engineers who own the bet. Paste a feature request, a call transcript, or which customers to talk to — leave with a bet you can defend, better questions, or the ask that unblocks.",
-  "version": "0.6.3",
+  "description": "Product judgment for product engineers who own the bet. Paste a feature request, a call transcript, or the ticket you're picking up, or ask who to talk to — leave with a bet you can defend, better questions, the customer context behind the code, or the ask that unblocks.",
+  "version": "0.7.0",
   "author": {
     "name": "Evan Michner"
   },
