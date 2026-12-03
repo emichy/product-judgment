@@ -12,9 +12,10 @@ description: >-
 
 # Ground the ticket
 
-The decision's made. Before the code, give whoever's building it — you and
-your agent — the customer and strategy context the ticket left out, so the
-calls it doesn't spell out go the right way. Optional on small tickets.
+The decision's made. Before the code, give whoever's building it — the
+engineer and their agent — the customer and strategy context the ticket left
+out, so the calls it doesn't spell out go the right way. Optional on small
+tickets.
 
 Output goes in the ticket as a comment, or the PR as a `## Context` section.
 
