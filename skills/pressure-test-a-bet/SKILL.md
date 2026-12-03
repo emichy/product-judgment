@@ -8,7 +8,8 @@ description: >-
   / "Should we build this?" / "Customers keep asking for X." / "Spar on this
   bet." Do not use for interview transcripts
   (extract-customer-insights for what the call means, review-interview for how
-  they ran it) or for drafting an internal ask (make-it-land).
+  they ran it), for drafting an internal ask (make-it-land), or for adding
+  context to a ticket you're already building (ground-the-ticket).
 ---
 
 # Pressure-test a bet

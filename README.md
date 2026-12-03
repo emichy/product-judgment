@@ -15,6 +15,7 @@ Quick install into Claude Code, Claude Desktop, Cursor.
 | Skill | Use when |
 |-------|----------|
 | `pressure-test-a-bet` | Idea, request, or bet to challenge |
+| `ground-the-ticket` | Picking up a ticket — check it against what customers do |
 | `prep-customer-interview` | Need a person to talk to, or a call's coming up |
 | `review-interview` | How the call went, what you missed |
 | `extract-customer-insights` | What the call means for the product |
