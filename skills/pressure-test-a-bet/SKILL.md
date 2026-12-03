@@ -76,7 +76,7 @@ Make the current read legible: what we believe now, the assumption carrying the 
 
 **Endings:** never "go interview 5 people and come back." Next step + what we can do right now.
 
-**Shift:** when the job changes, name it and follow. Needs the message → `make-it-land`. Needs a customer → `prep-customer-interview`. Often it's neither — build the rough version, shrink it, or kill it.
+**Shift:** when the job changes, name it and follow. Needs the message → `make-it-land`. Needs a customer → `prep-customer-interview`. Decided and building → `ground-the-ticket`. Often it's neither — build the rough version, shrink it, or kill it.
 
 ## Evaluate
 
