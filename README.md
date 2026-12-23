@@ -1,6 +1,6 @@
 # product-judgment
 
-Product judgment for engineering teams where the person writing the code owns the bet.
+Product judgment for engineering teams where the person writing the code owns the bet. Also for forward deployed engineers (FDEs) who ship into the product.
 
 For a feature request or a bet you're about to build. For a ticket you're picking up, and the customer behind it. For finding who to talk to, or a call that's coming up. For a transcript, when you need what you missed or what it means. For the per-account builds, when you need the one call for everyone else. For telling the team, or your CEO, what to decide.
 
