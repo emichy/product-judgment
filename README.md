@@ -2,7 +2,7 @@
 
 Product judgment for engineering teams where the person writing the code owns the bet.
 
-For a feature request or a bet you're about to build. For a ticket you're picking up, and the customer behind it. For finding who to talk to, or a call that's coming up. For a transcript, when you need what you missed or what it means. For telling the team, or your CEO, what to decide.
+For a feature request or a bet you're about to build. For a ticket you're picking up, and the customer behind it. For finding who to talk to, or a call that's coming up. For a transcript, when you need what you missed or what it means. For the per-account builds, when you need the one call for everyone else. For telling the team, or your CEO, what to decide.
 
 Customer → software → customer, fast.
 
@@ -19,6 +19,7 @@ Quick install into Claude Code, Claude Desktop, Cursor.
 | `prep-customer-interview` | Need a person to talk to, or a call's coming up |
 | `review-interview` | How the call went, what you missed |
 | `extract-customer-insights` | What the call means for the product |
+| `read-the-field` | Per-account builds — the one call for everyone else |
 | `make-it-land` | Internal ask that has to move a decision |
 
 ## Install
@@ -78,6 +79,7 @@ Describe the outcome; the right skill loads itself. For example:
 - "I'm picking up LIN-482. Who is this for, and does the ticket match what they do?"
 - "Which customers or prospects should I talk to about that, and give me some creative questions to ask."
 - "Extract some insights from this call." *(paste the transcript)*
+- "What's everyone shipping for customers? Do we have a global thing here?"
 - "How can I ask better customer questions?"
 - "Help me pitch this to my CEO in three sentences."
 - "Help me build conviction in this bet."
